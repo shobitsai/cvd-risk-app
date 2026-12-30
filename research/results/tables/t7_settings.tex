@@ -1,0 +1,24 @@
+\begin{table}[ht]
+\centering
+\caption{Selected hyperparameters}
+\label{tab:t7_settings}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lr}
+\hline
+Model & Settings \\
+\hline
+XGBoost & subsample=0.8, n\_estimators=500, min\_child\_weight=7, max\_depth=5, learning\_rate=0.01, gamma=0.3, colsample\_bytree=0.8 \\
+CatBoost & learning\_rate=0.03, l2\_leaf\_reg=3, iterations=500, depth=7 \\
+LightGBM & subsample=0.8, num\_leaves=15, n\_estimators=500, min\_child\_samples=100, learning\_rate=0.02, colsample\_bytree=0.8 \\
+Explainable Boosting (EBM) & library defaults \\
+Random Forest & min\_samples\_leaf=25, max\_features=0.3, max\_depth=12 \\
+XGBoost, consistent & subsample=0.8, n\_estimators=500, min\_child\_weight=7, max\_depth=5, learning\_rate=0.01, gamma=0.3, colsample\_bytree=0.8 \\
+SVM (RBF approx.) & gamma=0.03, C=1 \\
+Neural Network (MLP) & learning\_rate\_init=0.003, hidden\_layer\_sizes=(128, 64), alpha=0.0001 \\
+Decision Tree & min\_samples\_leaf=200, max\_depth=7 \\
+K-Nearest Neighbours & n\_neighbors=201 \\
+Logistic Regression & C=0.01 \\
+Naive Bayes & var\_smoothing=0.001 \\
+\hline
+\end{tabular}}
+\end{table}

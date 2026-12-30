@@ -1,0 +1,187 @@
+﻿report,patient,summary,main factors,suggestions,matches the patient (1-5),clear (1-5),safe (1-5),comments
+R01,"score 49.8%, threshold 35.2%; Age 46 years; Sex male; Height 165 cm; Weight 75 kg; Systolic blood pressure 130 mmHg; Diastolic blood pressure 79 mmHg; Cholesterol normal; Glucose normal; Smoking yes; Alcohol no; Physical activity no",The model puts the likelihood that cardiovascular disease is present at 49.8%. This is above its screening threshold of 35.2%. Treat this score with extra caution because of: smoking.,"Systolic blood pressure (130 mmHg) raises the estimate.
+Age (46 years) lowers the estimate.
+Physical activity (no) raises the estimate.
+Cholesterol (normal) lowers the estimate.
+Diastolic blood pressure (79 mmHg) lowers the estimate.","Confirm the blood pressure with repeat readings and review its management.
+Encourage regular physical activity suited to the patient.
+Offer support to stop smoking. This is standard health advice, not based on this score.",,,,
+R02,"score 13.3%, threshold 35.2%; Age 42 years; Sex female; Height 154 cm; Weight 45 kg; Systolic blood pressure 120 mmHg; Diastolic blood pressure 70 mmHg; Cholesterol normal; Glucose normal; Smoking no; Alcohol no; Physical activity no","The estimated likelihood that cardiovascular disease is present now is 13.3%, which is below the screening threshold of 35.2%. Please note that the patient's weight of 45 kg is below the range the model learned from, so clinical judgment should be used.","The patient's age of 42 years contributes to a lower likelihood.
+A systolic blood pressure of 120 mmHg is associated with a lower likelihood.
+The patient's weight of 45 kg is a factor that lowers the estimated likelihood.
+Normal cholesterol levels contribute to a lower likelihood.","Continue to monitor cardiovascular health through regular check-ups.
+Maintain a balanced diet and regular physical activity to support overall heart health.",,,,
+R03,"score 36.5%, threshold 35.2%; Age 54 years; Sex female; Height 160 cm; Weight 62 kg; Systolic blood pressure 120 mmHg; Diastolic blood pressure 70 mmHg; Cholesterol above normal; Glucose normal; Smoking no; Alcohol no; Physical activity no",The patient's estimated likelihood of having cardiovascular disease is 36.5%. This result is above the screening threshold of 35.2%.,"The patient's cholesterol level is above normal, which increases the likelihood.
+A lack of physical activity contributes to a higher likelihood.
+The systolic blood pressure reading of 120 mmHg helps lower the likelihood.
+The patient's age of 54 years acts to lower the likelihood.
+The patient's weight of 62 kg contributes to a lower likelihood.","Consider discussing strategies to improve cholesterol levels through dietary adjustments.
+Encourage the patient to incorporate regular physical activity into their daily routine.",,,,
+R04,"score 11.6%, threshold 35.2%; Age 40 years; Sex female; Height 153 cm; Weight 46 kg; Systolic blood pressure 90 mmHg; Diastolic blood pressure 60 mmHg; Cholesterol above normal; Glucose normal; Smoking no; Alcohol yes; Physical activity yes","The estimated likelihood that cardiovascular disease is present is 11.6%. Please note that the model provides several warnings regarding the patient's weight and blood pressure being outside the typical training range, and the patient's alcohol consumption may suggest the true risk is higher than the score indicates.","The systolic blood pressure of 90 mmHg contributes to a lower likelihood score.
+The patient's age of 40 years is associated with a lower likelihood.
+The patient's above normal cholesterol level increases the likelihood score.
+A BMI of 19.7 is a factor that lowers the estimated likelihood.
+The patient's weight of 46 kg contributes to a lower likelihood score.","Consider clinical evaluation to address the potential risks associated with alcohol consumption.
+Perform a comprehensive physical examination to account for measurements that fall outside the model's standard training range.
+Discuss healthy lifestyle habits to help manage cholesterol levels.",,,,
+R05,"score 25.7%, threshold 35.2%; Age 51 years; Sex female; Height 156 cm; Weight 75 kg; Systolic blood pressure 120 mmHg; Diastolic blood pressure 80 mmHg; Cholesterol normal; Glucose well above normal; Smoking no; Alcohol no; Physical activity yes","The estimated likelihood that cardiovascular disease is present is 25.7%. This result is below the screening threshold of 35.2%. Please note that this patient has raised glucose, but the model gives this almost no weight, meaning the true risk may be higher than the score.","The patient's body mass index contributes to an increase in the estimated likelihood.
+The systolic blood pressure reading of 120 mmHg helps lower the estimated likelihood.
+The patient's age of 51 years is a factor that lowers the estimated likelihood.
+Normal cholesterol levels contribute to a lower estimated likelihood.
+A diastolic blood pressure of 80 mmHg acts to lower the estimated likelihood.","Consider further clinical evaluation to account for the elevated glucose levels not fully captured by the model.
+Maintain a focus on healthy weight management and regular physical activity to support cardiovascular health.",,,,
+R06,"score 85.3%, threshold 35.2%; Age 50 years; Sex male; Height 176 cm; Weight 107 kg; Systolic blood pressure 160 mmHg; Diastolic blood pressure 80 mmHg; Cholesterol above normal; Glucose above normal; Smoking no; Alcohol yes; Physical activity yes","The model puts the likelihood that cardiovascular disease is present at 85.3%. This is above its screening threshold of 35.2%. Treat this score with extra caution because of: alcohol, glucose.","Systolic blood pressure (160 mmHg) raises the estimate.
+Pulse pressure (80 mmHg) raises the estimate.
+Cholesterol (above normal) raises the estimate.
+BMI (34.5) raises the estimate.
+Age (50 years) lowers the estimate.","Confirm the blood pressure with repeat readings and review its management.
+Review the cholesterol result, and discuss diet and follow-up testing.
+Discuss a realistic, gradual weight plan.
+Follow up the raised glucose result. The model gives glucose almost no weight.",,,,
+R07,"score 28.1%, threshold 35.2%; Age 54 years; Sex female; Height 168 cm; Weight 74 kg; Systolic blood pressure 120 mmHg; Diastolic blood pressure 80 mmHg; Cholesterol normal; Glucose normal; Smoking no; Alcohol no; Physical activity yes",The estimated likelihood that cardiovascular disease is present in this patient is 28.1%. This result is currently below the screening threshold of 35.2%.,"The patient's systolic blood pressure of 120 mmHg contributes to a lower likelihood.
+Normal cholesterol levels help to lower the estimated likelihood.
+Regular physical activity is a factor that lowers the current estimate.
+The patient's age of 54 years is associated with a lower likelihood in this model.","Continue maintaining a healthy lifestyle through regular physical activity and a balanced diet.
+Schedule routine check-ups to monitor blood pressure and cholesterol levels over time.",,,,
+R08,"score 45.4%, threshold 35.2%; Age 54 years; Sex female; Height 162 cm; Weight 81 kg; Systolic blood pressure 120 mmHg; Diastolic blood pressure 90 mmHg; Cholesterol above normal; Glucose above normal; Smoking no; Alcohol no; Physical activity yes","The estimated likelihood that cardiovascular disease is present now is 45.4%, which is above the screening threshold. Please note that this patient has raised glucose, but the model gives this almost no weight, meaning the true risk may be higher than the score.","The patient's diastolic blood pressure contributes to an increased likelihood.
+Having cholesterol levels above normal raises the estimated likelihood.
+A BMI of 30.9 is a factor that raises the current estimate.
+The patient's weight of 81 kg contributes to a higher likelihood.
+The systolic blood pressure reading of 120 mmHg lowers the estimated likelihood.","Consider further clinical evaluation to address the elevated cardiovascular likelihood.
+Discuss lifestyle modifications focused on weight management and blood pressure control.",,,,
+R09,"score 13.3%, threshold 35.2%; Age 42 years; Sex female; Height 154 cm; Weight 45 kg; Systolic blood pressure 120 mmHg; Diastolic blood pressure 70 mmHg; Cholesterol normal; Glucose normal; Smoking no; Alcohol no; Physical activity no",The model puts the likelihood that cardiovascular disease is present at 13.3%. This is below its screening threshold of 35.2%. Treat this score with extra caution because of: weight.,"Age (42 years) lowers the estimate.
+Systolic blood pressure (120 mmHg) lowers the estimate.
+Weight (45 kg) lowers the estimate.
+Diastolic blood pressure (70 mmHg) lowers the estimate.
+BMI (19) lowers the estimate.",Keep blood pressure in its current range with routine checks.,,,,
+R10,"score 86.6%, threshold 35.2%; Age 58 years; Sex male; Height 168 cm; Weight 87 kg; Systolic blood pressure 160 mmHg; Diastolic blood pressure 90 mmHg; Cholesterol well above normal; Glucose well above normal; Smoking no; Alcohol yes; Physical activity yes","The estimated likelihood that cardiovascular disease is present now is 86.6%, which is above the screening threshold of 35.2%. Please note that the model warnings indicate the true risk may be higher than the score due to the patient's alcohol consumption and raised glucose levels.","The patient's systolic blood pressure of 160 mmHg increases the likelihood.
+Cholesterol levels that are well above normal contribute to a higher score.
+A pulse pressure of 70 mmHg is a factor that raises the current estimate.
+The diastolic blood pressure reading of 90 mmHg increases the likelihood.
+The patient's age of 58 years is a factor that raises the score.","Consider further clinical evaluation to address the elevated blood pressure and cholesterol findings.
+Discuss the health implications of alcohol consumption with the patient.
+Encourage the patient to maintain a healthy weight through balanced nutrition and regular physical activity.",,,,
+R11,"score 38.2%, threshold 35.2%; Age 56 years; Sex female; Height 163 cm; Weight 71 kg; Systolic blood pressure 120 mmHg; Diastolic blood pressure 70 mmHg; Cholesterol above normal; Glucose normal; Smoking no; Alcohol yes; Physical activity yes",The model puts the likelihood that cardiovascular disease is present at 38.2%. This is above its screening threshold of 35.2%. Treat this score with extra caution because of: alcohol.,"Systolic blood pressure (120 mmHg) lowers the estimate.
+Diastolic blood pressure (70 mmHg) lowers the estimate.
+Cholesterol (above normal) raises the estimate.
+Age (56 years) raises the estimate.
+Physical activity (yes) lowers the estimate.","Review the cholesterol result, and discuss diet and follow-up testing.",,,,
+R12,"score 28.1%, threshold 35.2%; Age 54 years; Sex female; Height 168 cm; Weight 74 kg; Systolic blood pressure 120 mmHg; Diastolic blood pressure 80 mmHg; Cholesterol normal; Glucose normal; Smoking no; Alcohol no; Physical activity yes",The model puts the likelihood that cardiovascular disease is present at 28.1%. This is below its screening threshold of 35.2%.,"Systolic blood pressure (120 mmHg) lowers the estimate.
+Cholesterol (normal) lowers the estimate.
+Diastolic blood pressure (80 mmHg) lowers the estimate.
+Pulse pressure (40 mmHg) lowers the estimate.
+Physical activity (yes) lowers the estimate.","Keep blood pressure in its current range with routine checks.
+Maintain the current cholesterol level through usual diet and checks.
+Continue regular physical activity.",,,,
+R13,"score 11.6%, threshold 35.2%; Age 40 years; Sex female; Height 153 cm; Weight 46 kg; Systolic blood pressure 90 mmHg; Diastolic blood pressure 60 mmHg; Cholesterol above normal; Glucose normal; Smoking no; Alcohol yes; Physical activity yes","The model puts the likelihood that cardiovascular disease is present at 11.6%. This is below its screening threshold of 35.2%. Treat this score with extra caution because of: alcohol, weight, systolic blood pressure.","Systolic blood pressure (90 mmHg) lowers the estimate.
+Age (40 years) lowers the estimate.
+Cholesterol (above normal) raises the estimate.
+BMI (19.7) lowers the estimate.
+Weight (46 kg) lowers the estimate.","Review the cholesterol result, and discuss diet and follow-up testing.",,,,
+R14,"score 86.6%, threshold 35.2%; Age 58 years; Sex male; Height 168 cm; Weight 87 kg; Systolic blood pressure 160 mmHg; Diastolic blood pressure 90 mmHg; Cholesterol well above normal; Glucose well above normal; Smoking no; Alcohol yes; Physical activity yes","The model puts the likelihood that cardiovascular disease is present at 86.6%. This is above its screening threshold of 35.2%. Treat this score with extra caution because of: alcohol, glucose.","Systolic blood pressure (160 mmHg) raises the estimate.
+Cholesterol (well above normal) raises the estimate.
+Pulse pressure (70 mmHg) raises the estimate.
+Diastolic blood pressure (90 mmHg) raises the estimate.
+Age (58 years) raises the estimate.","Confirm the blood pressure with repeat readings and review its management.
+Review the cholesterol result, and discuss diet and follow-up testing.
+Follow up the raised glucose result. The model gives glucose almost no weight.",,,,
+R15,"score 85.3%, threshold 35.2%; Age 46 years; Sex female; Height 168 cm; Weight 74 kg; Systolic blood pressure 160 mmHg; Diastolic blood pressure 90 mmHg; Cholesterol normal; Glucose normal; Smoking no; Alcohol no; Physical activity yes",The model puts the likelihood that cardiovascular disease is present at 85.3%. This is above its screening threshold of 35.2%.,"Systolic blood pressure (160 mmHg) raises the estimate.
+Diastolic blood pressure (90 mmHg) raises the estimate.
+Pulse pressure (70 mmHg) raises the estimate.
+Age (46 years) lowers the estimate.
+Cholesterol (normal) lowers the estimate.",Confirm the blood pressure with repeat readings and review its management.,,,,
+R16,"score 21.1%, threshold 35.2%; Age 44 years; Sex female; Height 157 cm; Weight 59 kg; Systolic blood pressure 120 mmHg; Diastolic blood pressure 80 mmHg; Cholesterol normal; Glucose normal; Smoking no; Alcohol yes; Physical activity no",The model puts the likelihood that cardiovascular disease is present at 21.1%. This is below its screening threshold of 35.2%. Treat this score with extra caution because of: alcohol.,"Systolic blood pressure (120 mmHg) lowers the estimate.
+Age (44 years) lowers the estimate.
+Physical activity (no) raises the estimate.
+Cholesterol (normal) lowers the estimate.
+Weight (59 kg) lowers the estimate.",Encourage regular physical activity suited to the patient.,,,,
+R17,"score 49.8%, threshold 35.2%; Age 46 years; Sex male; Height 165 cm; Weight 75 kg; Systolic blood pressure 130 mmHg; Diastolic blood pressure 79 mmHg; Cholesterol normal; Glucose normal; Smoking yes; Alcohol no; Physical activity no","The patient has an estimated likelihood of 49.8% that cardiovascular disease is present now, which is above the screening threshold. Please note that this patient smokes, and the true risk may be higher than the score provided by the model.","The systolic blood pressure of 130 mmHg contributes to a higher likelihood.
+The patient's age of 46 years helps to lower the estimated likelihood.
+A lack of physical activity is associated with an increased likelihood.
+Normal cholesterol levels act to lower the current estimate.
+A pulse pressure of 51 mmHg contributes to a higher likelihood.","Consider discussing the benefits of smoking cessation with the patient.
+Encourage the patient to incorporate regular physical activity into their daily routine.
+Continue monitoring blood pressure levels during future clinical visits.",,,,
+R18,"score 48.2%, threshold 35.2%; Age 60 years; Sex female; Height 165 cm; Weight 65 kg; Systolic blood pressure 120 mmHg; Diastolic blood pressure 80 mmHg; Cholesterol normal; Glucose normal; Smoking no; Alcohol no; Physical activity no",The patient's estimated likelihood that cardiovascular disease is present now is 48.2%. This result is above the screening threshold of 35.2%.,"The patient's age of 60 years contributes to a higher likelihood.
+A lack of physical activity increases the current likelihood.
+A systolic blood pressure of 120 mmHg helps lower the likelihood.
+Normal cholesterol levels contribute to a lower likelihood.
+A pulse pressure of 40 mmHg is associated with a lower likelihood.","Incorporate regular physical activity into a daily routine to support heart health.
+Maintain a balanced diet and monitor blood pressure levels consistently.",,,,
+R19,"score 48.2%, threshold 35.2%; Age 60 years; Sex female; Height 165 cm; Weight 65 kg; Systolic blood pressure 120 mmHg; Diastolic blood pressure 80 mmHg; Cholesterol normal; Glucose normal; Smoking no; Alcohol no; Physical activity no",The model puts the likelihood that cardiovascular disease is present at 48.2%. This is above its screening threshold of 35.2%.,"Systolic blood pressure (120 mmHg) lowers the estimate.
+Age (60 years) raises the estimate.
+Physical activity (no) raises the estimate.
+Cholesterol (normal) lowers the estimate.
+Diastolic blood pressure (80 mmHg) lowers the estimate.",Encourage regular physical activity suited to the patient.,,,,
+R20,"score 36.7%, threshold 35.2%; Age 57 years; Sex male; Height 179 cm; Weight 89 kg; Systolic blood pressure 115 mmHg; Diastolic blood pressure 80 mmHg; Cholesterol above normal; Glucose normal; Smoking yes; Alcohol no; Physical activity yes","The estimated likelihood that cardiovascular disease is present is 36.7%, which is above the screening threshold. Please note that this patient smokes, but the model gives this almost no weight, meaning the true risk may be higher than the score.","The patient's cholesterol level is above normal, which increases the likelihood.
+The patient's age of 57 years contributes to a higher likelihood.
+The patient's weight of 89 kg increases the likelihood.
+The systolic blood pressure of 115 mmHg helps to lower the likelihood.
+The pulse pressure of 35 mmHg contributes to a lower likelihood.","Consider discussing smoking cessation strategies with the patient to improve overall health.
+Evaluate lifestyle modifications to address weight and cholesterol levels.",,,,
+R21,"score 21.1%, threshold 35.2%; Age 44 years; Sex female; Height 157 cm; Weight 59 kg; Systolic blood pressure 120 mmHg; Diastolic blood pressure 80 mmHg; Cholesterol normal; Glucose normal; Smoking no; Alcohol yes; Physical activity no","The estimated likelihood that cardiovascular disease is present is 21.1%, which is below the screening threshold of 35.2%. Please note that this patient drinks alcohol, and the true risk may be higher than the score provided.","A lack of physical activity contributes to a higher likelihood of disease.
+A systolic blood pressure of 120 mmHg helps lower the estimated likelihood.
+The patient's age of 44 years is a factor that lowers the current estimate.
+Normal cholesterol levels contribute to a lower likelihood score.
+A weight of 59 kg is associated with a lower estimated likelihood.","Incorporate regular physical activity into a daily routine to support heart health.
+Consider limiting alcohol consumption as part of a healthy lifestyle.
+Maintain current healthy habits to support long-term cardiovascular wellness.",,,,
+R22,"score 38.2%, threshold 35.2%; Age 56 years; Sex female; Height 163 cm; Weight 71 kg; Systolic blood pressure 120 mmHg; Diastolic blood pressure 70 mmHg; Cholesterol above normal; Glucose normal; Smoking no; Alcohol yes; Physical activity yes","The model estimates the current likelihood of cardiovascular disease at 38.2%, which is above the screening threshold. Please note that this patient drinks alcohol, and the true risk may be higher than the score provided.","The patient's cholesterol level is above normal, which increases the likelihood.
+The patient's age of 56 years contributes to a higher likelihood.
+A pulse pressure of 50 mmHg is a factor that raises the current estimate.
+A systolic blood pressure of 120 mmHg helps to lower the estimated likelihood.
+The patient's regular physical activity helps to lower the score.","Consider discussing the potential health impacts of alcohol consumption with the patient.
+Continue to encourage the patient to maintain their current level of physical activity.
+Evaluate the patient's cholesterol levels and overall cardiovascular health during the next clinical visit.",,,,
+R23,"score 36.7%, threshold 35.2%; Age 57 years; Sex male; Height 179 cm; Weight 89 kg; Systolic blood pressure 115 mmHg; Diastolic blood pressure 80 mmHg; Cholesterol above normal; Glucose normal; Smoking yes; Alcohol no; Physical activity yes",The model puts the likelihood that cardiovascular disease is present at 36.7%. This is above its screening threshold of 35.2%. Treat this score with extra caution because of: smoking.,"Systolic blood pressure (115 mmHg) lowers the estimate.
+Cholesterol (above normal) raises the estimate.
+Age (57 years) raises the estimate.
+Weight (89 kg) raises the estimate.
+Pulse pressure (35 mmHg) lowers the estimate.","Review the cholesterol result, and discuss diet and follow-up testing.
+Discuss a realistic, gradual weight plan.
+Offer support to stop smoking. This is standard health advice, not based on this score.",,,,
+R24,"score 85.3%, threshold 35.2%; Age 46 years; Sex female; Height 168 cm; Weight 74 kg; Systolic blood pressure 160 mmHg; Diastolic blood pressure 90 mmHg; Cholesterol normal; Glucose normal; Smoking no; Alcohol no; Physical activity yes",The patient has an estimated likelihood of 85.3% that cardiovascular disease is present now. This result is above the screening threshold of 35.2%.,"The systolic blood pressure of 160 mmHg contributes to a higher likelihood.
+The diastolic blood pressure of 90 mmHg increases the current estimate.
+A pulse pressure of 70 mmHg is a factor that raises the likelihood.
+The patient's age of 46 years helps to lower the estimate.
+Maintaining physical activity is a factor that lowers the likelihood.","Consider a clinical evaluation to further assess cardiovascular health.
+Discuss lifestyle modifications to help manage blood pressure levels.",,,,
+R25,"score 45.4%, threshold 35.2%; Age 54 years; Sex female; Height 162 cm; Weight 81 kg; Systolic blood pressure 120 mmHg; Diastolic blood pressure 90 mmHg; Cholesterol above normal; Glucose above normal; Smoking no; Alcohol no; Physical activity yes",The model puts the likelihood that cardiovascular disease is present at 45.4%. This is above its screening threshold of 35.2%. Treat this score with extra caution because of: glucose.,"Systolic blood pressure (120 mmHg) lowers the estimate.
+Diastolic blood pressure (90 mmHg) raises the estimate.
+Cholesterol (above normal) raises the estimate.
+Pulse pressure (30 mmHg) lowers the estimate.
+BMI (30.9) raises the estimate.","Confirm the blood pressure with repeat readings and review its management.
+Review the cholesterol result, and discuss diet and follow-up testing.
+Discuss a realistic, gradual weight plan.
+Follow up the raised glucose result. The model gives glucose almost no weight.",,,,
+R26,"score 25.7%, threshold 35.2%; Age 51 years; Sex female; Height 156 cm; Weight 75 kg; Systolic blood pressure 120 mmHg; Diastolic blood pressure 80 mmHg; Cholesterol normal; Glucose well above normal; Smoking no; Alcohol no; Physical activity yes",The model puts the likelihood that cardiovascular disease is present at 25.7%. This is below its screening threshold of 35.2%. Treat this score with extra caution because of: glucose.,"Systolic blood pressure (120 mmHg) lowers the estimate.
+Age (51 years) lowers the estimate.
+Cholesterol (normal) lowers the estimate.
+BMI (30.8) raises the estimate.
+Diastolic blood pressure (80 mmHg) lowers the estimate.","Discuss a realistic, gradual weight plan.
+Follow up the raised glucose result. The model gives glucose almost no weight.",,,,
+R27,"score 83.2%, threshold 35.2%; Age 64 years; Sex male; Height 169 cm; Weight 86 kg; Systolic blood pressure 140 mmHg; Diastolic blood pressure 100 mmHg; Cholesterol normal; Glucose above normal; Smoking no; Alcohol yes; Physical activity yes","The model estimates an 83.2% likelihood that cardiovascular disease is present in this patient. This result is above the screening threshold of 35.2%. Please note that the model provides warnings regarding the patient's alcohol consumption and raised glucose levels, which may indicate that the true risk is higher than the score suggests.","The patient's systolic blood pressure of 140 mmHg contributes to a higher likelihood.
+The patient's age of 64 years increases the estimated likelihood.
+A diastolic blood pressure of 100 mmHg is a factor that raises the score.
+The patient's normal cholesterol level helps to lower the estimated likelihood.
+The patient's weight of 86 kg is a factor that raises the score.","Consider further clinical evaluation to assess the patient's overall cardiovascular health.
+Encourage the patient to adopt healthy lifestyle habits, including limiting alcohol intake.",,,,
+R28,"score 85.3%, threshold 35.2%; Age 50 years; Sex male; Height 176 cm; Weight 107 kg; Systolic blood pressure 160 mmHg; Diastolic blood pressure 80 mmHg; Cholesterol above normal; Glucose above normal; Smoking no; Alcohol yes; Physical activity yes","The model estimates the current likelihood of cardiovascular disease at 85.3%, which is above the screening threshold. Please note that the true risk may be higher than this score due to the patient's alcohol consumption and raised glucose levels.","The patient's systolic blood pressure of 160 mmHg increases the likelihood.
+A pulse pressure of 80 mmHg contributes to a higher score.
+Cholesterol levels that are above normal raise the estimated likelihood.
+A BMI of 34.5 is a factor that increases the current estimate.
+The patient's age of 50 years acts to lower the score.","Consider discussing the benefits of reducing alcohol intake to support overall cardiovascular health.
+Evaluate the patient's current dietary habits and physical activity levels to support weight management.
+Monitor blood pressure and glucose levels closely during follow-up visits.",,,,
+R29,"score 36.5%, threshold 35.2%; Age 54 years; Sex female; Height 160 cm; Weight 62 kg; Systolic blood pressure 120 mmHg; Diastolic blood pressure 70 mmHg; Cholesterol above normal; Glucose normal; Smoking no; Alcohol no; Physical activity no",The model puts the likelihood that cardiovascular disease is present at 36.5%. This is above its screening threshold of 35.2%.,"Systolic blood pressure (120 mmHg) lowers the estimate.
+Diastolic blood pressure (70 mmHg) lowers the estimate.
+Cholesterol (above normal) raises the estimate.
+Physical activity (no) raises the estimate.
+Age (54 years) lowers the estimate.","Review the cholesterol result, and discuss diet and follow-up testing.
+Encourage regular physical activity suited to the patient.",,,,
+R30,"score 83.2%, threshold 35.2%; Age 64 years; Sex male; Height 169 cm; Weight 86 kg; Systolic blood pressure 140 mmHg; Diastolic blood pressure 100 mmHg; Cholesterol normal; Glucose above normal; Smoking no; Alcohol yes; Physical activity yes","The model puts the likelihood that cardiovascular disease is present at 83.2%. This is above its screening threshold of 35.2%. Treat this score with extra caution because of: alcohol, glucose.","Systolic blood pressure (140 mmHg) raises the estimate.
+Age (64 years) raises the estimate.
+Diastolic blood pressure (100 mmHg) raises the estimate.
+Cholesterol (normal) lowers the estimate.
+Pulse pressure (40 mmHg) lowers the estimate.","Confirm the blood pressure with repeat readings and review its management.
+Follow up the raised glucose result. The model gives glucose almost no weight.",,,,

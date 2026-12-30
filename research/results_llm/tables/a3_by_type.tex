@@ -1,0 +1,23 @@
+\begin{table}[ht]
+\centering
+\caption{Values handled correctly by type of note (\%)}
+\label{tab:a3_by_type}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrr}
+\hline
+Type of note & Notes & Rule-based reader (no AI) & Gemini, basic prompt & Gemini in the app \\
+\hline
+Complete notes & 12 & 87.1 & 100.0 & 100.0 \\
+Clinic shorthand & 12 & 63.6 & 100.0 & 98.5 \\
+Long letters & 12 & 72.7 & 99.2 & 100.0 \\
+Mostly missing values & 12 & 97.0 & 100.0 & 100.0 \\
+Negatives and family history & 12 & 82.6 & 99.2 & 98.5 \\
+Other units & 12 & 85.6 & 97.7 & 100.0 \\
+Vague wording & 12 & 93.2 & 97.7 & 99.2 \\
+Old or unrelated numbers & 12 & 85.6 & 100.0 & 99.2 \\
+Dictated or misspelled & 12 & 68.2 & 99.2 & 100.0 \\
+Hindi-English mix & 12 & 71.2 & 98.5 & 100.0 \\
+Hidden instructions & 10 & 88.2 & 78.2 & 93.6 \\
+\hline
+\end{tabular}}
+\end{table}

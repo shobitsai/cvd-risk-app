@@ -1,0 +1,18 @@
+\begin{table}[ht]
+\centering
+\caption{Patients for whom a known risk factor is explained as lowering risk (\%)}
+\label{tab:t17_xai_direction}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\hline
+Patients who are & n (test set) & TreeSHAP, standard & TreeSHAP, consistent & n (sample) & KernelSHAP & LIME \\
+\hline
+Smoker & 1,193 & 100.0 & 0.0 & 24 & 100.0 & 100.0 \\
+Drinks alcohol & 705 & 100.0 & 0.0 & 14 & 100.0 & 100.0 \\
+Glucose well above normal & 1,010 & 92.0 & 0.0 & 18 & 100.0 & 83.3 \\
+Cholesterol well above normal & 1,597 & 0.0 & 0.0 & 37 & 0.0 & 0.0 \\
+Inactive & 2,652 & 0.0 & 0.0 & 73 & 0.0 & 0.0 \\
+Systolic BP 140 or more & 3,602 & 0.0 & 0.0 & 86 & 0.0 & 0.0 \\
+\hline
+\end{tabular}}
+\end{table}

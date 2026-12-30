@@ -1,0 +1,18 @@
+\begin{table}[ht]
+\centering
+\caption{Agreement between explanation methods}
+\label{tab:t16_xai_agreement}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrr}
+\hline
+Methods & Rank correlation & Same top 3 features & Same direction for top 3 \\
+\hline
+TreeSHAP and KernelSHAP & 0.932 & 0.928 & 1.000 \\
+TreeSHAP and LIME & 0.667 & 0.708 & 0.990 \\
+TreeSHAP and Occlusion & 0.839 & 0.844 & 0.979 \\
+KernelSHAP and LIME & 0.693 & 0.713 & 0.992 \\
+KernelSHAP and Occlusion & 0.872 & 0.866 & 0.987 \\
+LIME and Occlusion & 0.592 & 0.661 & 0.942 \\
+\hline
+\end{tabular}}
+\end{table}

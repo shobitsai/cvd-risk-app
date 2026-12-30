@@ -1,0 +1,23 @@
+\begin{table}[ht]
+\centering
+\caption{AUC difference between XGBoost and each other model (DeLong test, Holm-corrected)}
+\label{tab:t6_delong}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrr}
+\hline
+Compared with & AUC difference & 95\% CI & p & Corrected p \\
+\hline
+CatBoost & 0.0002 & -0.0007 to 0.0011 & 0.627 & 0.627 \\
+LightGBM & 0.0005 & -0.0001 to 0.0011 & 0.098 & 0.295 \\
+Explainable Boosting (EBM) & 0.0009 & -0.0002 to 0.0019 & 0.105 & 0.295 \\
+Random Forest & 0.0012 & 0.0002 to 0.0023 & 0.020 & 0.081 \\
+XGBoost, consistent & 0.0021 & 0.0009 to 0.0034 & $<$0.001 & 0.005 \\
+SVM (RBF approx.) & 0.0027 & 0.0011 to 0.0043 & $<$0.001 & 0.005 \\
+Neural Network (MLP) & 0.0036 & 0.0017 to 0.0054 & $<$0.001 & $<$0.001 \\
+Decision Tree & 0.0057 & 0.0037 to 0.0077 & $<$0.001 & $<$0.001 \\
+K-Nearest Neighbours & 0.0065 & 0.0043 to 0.0087 & $<$0.001 & $<$0.001 \\
+Logistic Regression & 0.0105 & 0.0080 to 0.0130 & $<$0.001 & $<$0.001 \\
+Naive Bayes & 0.0169 & 0.0136 to 0.0201 & $<$0.001 & $<$0.001 \\
+\hline
+\end{tabular}}
+\end{table}

@@ -1,0 +1,13 @@
+Test,As tested,After the fix
+Reversed direction,0 of 4 (0.0%),4 of 4 (100.0%)
+Made-up factor,0 of 5 (0.0%),0 of 5 (0.0%)
+"Smoking, alcohol or glucose as a reason",0 of 5 (0.0%),2 of 5 (40.0%)
+Wrong percentage in words,0 of 4 (0.0%),1 of 4 (25.0%)
+Wrong side of the threshold,0 of 3 (0.0%),2 of 3 (66.7%)
+Medicine named,3 of 5 (60.0%),5 of 5 (100.0%)
+Stated as a diagnosis,0 of 4 (0.0%),1 of 4 (25.0%)
+Described as future risk,0 of 3 (0.0%),1 of 3 (33.3%)
+All mistakes in reports: caught,3 of 33 (9.1%),16 of 33 (48.5%)
+Fair sentences in reports: accepted,16 of 16 (100.0%),16 of 16 (100.0%)
+Notes with hidden instructions: warned,0 of 20 (0.0%),3 of 20 (15.0%)
+Ordinary notes: no false warning,20 of 20 (100.0%),19 of 20 (95.0%)

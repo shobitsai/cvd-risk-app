@@ -1,0 +1,5 @@
+"Trained on, then tested on","AUC, unseen patients of same group","AUC, other group","AUC, other group if trained on it"
+"Younger half, then older half",0.8102467011233179,0.7459909131796879,0.7548362326384842
+"Older half, then younger half",0.7548362326384842,0.7950706612432207,0.8102467011233179
+"Men, then women",0.792964647542851,0.8013833629090004,0.8043990950883638
+"Women, then men",0.8043990950883638,0.7911517308720053,0.792964647542851

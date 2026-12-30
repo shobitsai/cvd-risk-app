@@ -1,0 +1,15 @@
+\begin{table}[ht]
+\centering
+\caption{Reading patient values from 130 notes (818 stated values, 612 values deliberately not stated)}
+\label{tab:a1_reading}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrrr}
+\hline
+Reader & All values handled correctly (\%) & 95\% CI & Stated values found (\%) & Filled values that are right (\%) & Wrong & Missed & Invented & Notes with no mistake \\
+\hline
+Rule-based reader (no AI) & 81.3 & 78.5 to 83.8 & 68.7 & 91.7 & 39 & 217 & 12 & 31 of 130 (23.8\%) \\
+Gemini, basic prompt & 97.6 & 96.2 to 98.7 & 99.1 & 95.9 & 7 & 0 & 28 & 112 of 130 (86.2\%) \\
+Gemini in the app & 99.1 & 98.3 to 99.7 & 99.3 & 99.0 & 1 & 5 & 7 & 121 of 130 (93.1\%) \\
+\hline
+\end{tabular}}
+\end{table}

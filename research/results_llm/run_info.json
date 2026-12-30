@@ -1,0 +1,9 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "app_code_version": "ee366f8bd4c1",
+  "notes": 130,
+  "patients": 100,
+  "answers": 473,
+  "python": "3.12.10",
+  "scored_at": "2026-12-30 10:30"
+}

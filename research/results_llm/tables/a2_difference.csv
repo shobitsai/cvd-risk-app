@@ -1,0 +1,3 @@
+Compared with,Difference in correct values (points),95% CI,"p, notes with no mistake (McNemar)"
+Rule-based reader (no AI),17.83216783216783,15.2 to 20.5,<0.001
+"Gemini, basic prompt",1.5384615384615383,0.5 to 2.8,0.049

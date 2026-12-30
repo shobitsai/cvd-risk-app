@@ -1,0 +1,17 @@
+\begin{table}[ht]
+\centering
+\caption{Explanation methods compared on the same XGBoost model and 300 test patients}
+\label{tab:t14_xai}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrr}
+\hline
+Method & Faithfulness (removal area) & Agreement with single-feature effect & Same result when rerun & Stability to small measurement noise & Time per patient (ms) \\
+\hline
+TreeSHAP & 0.991 & 0.968 & 1.000 & 0.946 & 0.800 \\
+KernelSHAP & 0.994 & 0.971 & 0.926 & 0.944 & 703.163 \\
+LIME & 0.953 & 0.802 & 0.908 & 0.925 & 61.849 \\
+Occlusion & 0.991 &  & 1.000 & 0.904 & 6.808 \\
+Random order (baseline) & 0.597 &  &  &  &  \\
+\hline
+\end{tabular}}
+\end{table}

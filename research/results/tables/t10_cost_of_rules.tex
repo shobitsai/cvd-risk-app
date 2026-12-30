@@ -1,0 +1,14 @@
+\begin{table}[ht]
+\centering
+\caption{Cost of adding medical rules}
+\label{tab:t10_cost_of_rules}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrr}
+\hline
+Model & Test AUC & 95\% CI & Change vs standard & p & Brier \\
+\hline
+Standard XGBoost & 0.8016 & 0.7942 to 0.8090 & 0.0000 &  & 0.1804 \\
+XGBoost with medical rules & 0.7995 & 0.7920 to 0.8069 & -0.0021 & $<$0.001 & 0.1812 \\
+\hline
+\end{tabular}}
+\end{table}

@@ -1,0 +1,16 @@
+\begin{table}[ht]
+\centering
+\caption{Transfer between patient groups, tested on held-out patients}
+\label{tab:t13_transfer}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrr}
+\hline
+Trained on, then tested on & AUC, unseen patients of same group & AUC, other group & AUC, other group if trained on it \\
+\hline
+Younger half, then older half & 0.810 & 0.746 & 0.755 \\
+Older half, then younger half & 0.755 & 0.795 & 0.810 \\
+Men, then women & 0.793 & 0.801 & 0.804 \\
+Women, then men & 0.804 & 0.791 & 0.793 \\
+\hline
+\end{tabular}}
+\end{table}

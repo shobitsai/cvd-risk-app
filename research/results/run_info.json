@@ -1,0 +1,9 @@
+{
+  "python": "3.13.18",
+  "xgboost": "3.5.0",
+  "scikit-learn": "1.6.1",
+  "numpy": "2.4.6",
+  "seed": 42,
+  "test_rows_identical_to_a_training_row": 207,
+  "xgboost_auc_without_them": 0.8009814927235914
+}

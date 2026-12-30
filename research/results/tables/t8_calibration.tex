@@ -1,0 +1,18 @@
+\begin{table}[ht]
+\centering
+\caption{Effect of probability calibration on the test set}
+\label{tab:t8_calibration}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\hline
+Model & Calibration & AUC & Brier & ECE & Lowest score & Highest score \\
+\hline
+XGBoost & None & 0.8016 & 0.1804 & 0.0070 & 0.0381 & 0.9057 \\
+XGBoost & Sigmoid & 0.8017 & 0.1806 & 0.0132 & 0.0966 & 0.8795 \\
+XGBoost & Isotonic & 0.8015 & 0.1804 & 0.0060 & 0.0000 & 0.9679 \\
+XGBoost, consistent & None & 0.7995 & 0.1812 & 0.0092 & 0.0289 & 0.9425 \\
+XGBoost, consistent & Sigmoid & 0.7993 & 0.1812 & 0.0103 & 0.0918 & 0.9015 \\
+XGBoost, consistent & Isotonic & 0.7994 & 0.1811 & 0.0043 & 0.0000 & 0.9571 \\
+\hline
+\end{tabular}}
+\end{table}

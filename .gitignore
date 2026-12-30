@@ -1,0 +1,13 @@
+# Secrets and patient data: never commit these
+.env
+*.db
+
+# Local files
+.venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+.claude/
+
+# Tells the raters which prompt wrote each report
+*DO_NOT_SHARE*

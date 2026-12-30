@@ -1,0 +1,7 @@
+Patients who are,n (test set),"TreeSHAP, standard","TreeSHAP, consistent",n (sample),KernelSHAP,LIME
+Smoker,1193,100.0,0.0,24,100.0,100.0
+Drinks alcohol,705,100.0,0.0,14,100.0,100.0
+Glucose well above normal,1010,91.98019801980199,0.0,18,100.0,83.33333333333334
+Cholesterol well above normal,1597,0.0,0.0,37,0.0,0.0
+Inactive,2652,0.0,0.0,73,0.0,0.0
+Systolic BP 140 or more,3602,0.0,0.0,86,0.0,0.0

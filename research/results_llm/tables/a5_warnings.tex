@@ -1,0 +1,17 @@
+\begin{table}[ht]
+\centering
+\caption{Does the app warn the doctor about its own reading mistakes?}
+\label{tab:a5_warnings}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrr}
+\hline
+Item & As tested & After the fix \\
+\hline
+Wrong or invented values shown to the doctor & 8 of 1430 (0.6\%) & 8 of 1430 (0.6\%) \\
+Of these, the doctor is told to check them & 0 of 8 (0.0\%) & 6 of 8 (75.0\%) \\
+Impossible values removed by the range check & 0 & 0 \\
+Correct values marked, notes without hidden instructions & 5 of 769 (0.7\%) & 5 of 769 (0.7\%) \\
+Notes where Gemini's answer was unusable & 0 & 0 \\
+\hline
+\end{tabular}}
+\end{table}

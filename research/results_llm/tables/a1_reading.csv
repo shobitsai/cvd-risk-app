@@ -1,0 +1,4 @@
+Reader,All values handled correctly (%),95% CI,Stated values found (%),Filled values that are right (%),Wrong,Missed,Invented,Notes with no mistake
+Rule-based reader (no AI),81.25874125874127,78.5 to 83.8,68.7041564792176,91.68026101141925,39,217,12,31 of 130 (23.8%)
+"Gemini, basic prompt",97.55244755244755,96.2 to 98.7,99.14425427872861,95.8628841607565,7,0,28,112 of 130 (86.2%)
+Gemini in the app,99.0909090909091,98.3 to 99.7,99.26650366748166,99.02439024390245,1,5,7,121 of 130 (93.1%)
